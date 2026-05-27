@@ -1,0 +1,30 @@
+# PowerPoint decks & Office temp lock files (do not publish generated decks)
+*.pptx
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Internal architecture plan — not for the public repo
+cataloging-architecture-plan.md
+plan.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+{
+  "as_of_quarter": "Q1 2026",
+  "totals_sf": {
+    "direct": 489950,
+    "sublet": 244840,
+    "overall": 734790
+  },
+  "end_of_line_pct": {
+    "direct": 2.3,
+    "sublet": 1.1,
+    "overall": 3.4
+  }
+}
